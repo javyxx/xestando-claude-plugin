@@ -9,7 +9,7 @@
     "url": "https://xestando.com"
   },
   "homepage": "https://xestando.com/ia-conectada/",
-  "repository": "https://gitlab.com/javyxx/xestando-claude-plugin",
+  "repository": "https://github.com/javyxx/xestando-claude-plugin",
   "license": "MIT",
   "keywords": [
     "erp",

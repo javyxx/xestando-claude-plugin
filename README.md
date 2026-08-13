@@ -23,8 +23,9 @@ tokens or secrets to paste or store in the repository. You need a Xestando accou
 
 ## What you get
 
-Six commands, a skill that teaches Claude the approval flow and Spanish invoicing
-conventions, and Xestando's hosted MCP server (`https://api.xestando.com/mcp`).
+Six skills you can also invoke as slash commands, a skill that teaches Claude the
+approval flow and Spanish invoicing conventions, and Xestando's hosted MCP server
+(`https://api.xestando.com/mcp`).
 
 | Command | What it does |
 | --- | --- |
@@ -50,8 +51,8 @@ person by push or WhatsApp. Claude picks them as needed.
   account to the model in the conversation, as any MCP tool does.
 - **Local files stay local** unless you ask for them: the commands that read invoices or
   tickets from disk send only the fields of the resulting accounting entry.
-- The plugin ships no binaries, no hooks and no scripts — a manifest, an MCP endpoint,
-  six markdown commands and one skill.
+- The plugin ships no binaries, no hooks and no scripts — a manifest, an MCP endpoint
+  and seven markdown skills.
 
 ## En español
 
