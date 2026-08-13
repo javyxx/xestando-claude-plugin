@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "xestando",
+  "displayName": "Xestando",
+  "version": "0.1.0",
+  "description": "Run your business from the terminal: Xestando's hosted MCP server brings invoices, expenses, quotes, contacts, files and PDF reports into Claude Code. Every write is a proposal that you approve in the Xestando app before anything is saved.",
+  "author": {
+    "name": "Xestando",
+    "url": "https://xestando.com"
+  },
+  "homepage": "https://xestando.com/ia-conectada/",
+  "repository": "https://gitlab.com/javyxx/xestando-claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "erp",
+    "invoicing",
+    "accounting",
+    "expenses",
+    "spain",
+    "verifactu",
+    "smb",
+    "mcp"
+  ],
+  "mcpServers": "./.mcp.json"
+}
