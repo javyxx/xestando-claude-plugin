@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title description">
+  <title id="title">Xestando</title>
+  <desc id="description">Símbolo estándar de Xestando sin elementos decorativos</desc>
+  <defs>
+    <linearGradient id="xestando-right-light" x1="34.77" y1="26.25" x2="135.64" y2="165.91" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0000ff"/>
+      <stop offset=".5" stop-color="#0083ca"/>
+      <stop offset=".68" stop-color="#00d7a8"/>
+      <stop offset="1" stop-color="#0002fe"/>
+    </linearGradient>
+    <linearGradient id="xestando-left-light" x1="-36.13" y1="172.06" x2="105.65" y2="39.44" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0000ff"/>
+      <stop offset=".51" stop-color="#004de0"/>
+      <stop offset=".93" stop-color="#00d7a8"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(128 78) scale(1.9)">
+    <path fill="url(#xestando-right-light)" d="M91.5 174.6V167c5.3-2.7 10.1-6.2 14.2-10.4C120.9 141.1 138.1 106 83 34.7l-2.3-2.8V21.2c66.2 80.8 47.1 122.5 29.8 140.1-4.5 4.6-13 10.2-19 13.3z"/>
+    <path fill="url(#xestando-left-light)" d="M40.4 173.4C29.8 167.5 13 154.1 9 133.1 2.8 100.8 20.9 58.2 62.9 6.5v10.8C22.8 66.7 9.9 102 15.7 131.8c3.6 18.4 15.4 28.5 24.8 33.7l-.1 7.9z"/>
+    <circle fill="#0000ff" cx="68.2" cy="153.2" r="12.7"/>
+    <circle fill="#0000ff" cx="68.2" cy="111.1" r="12.7"/>
+    <circle fill="#0000ff" cx="68.2" cy="69.8" r="12.7"/>
+  </g>
+</svg>

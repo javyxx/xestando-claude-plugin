@@ -1,0 +1,23 @@
+{
+  "name": "xestando",
+  "version": "0.2.0",
+  "description": "Run your business from Cursor: invoices, expenses, quotes, contacts, files, knowledge and templates through Xestando's hosted MCP. Every write is a proposal you approve in the Xestando app.",
+  "author": {
+    "name": "Xestando"
+  },
+  "homepage": "https://xestando.com/ia-conectada/",
+  "repository": "https://github.com/javyxx/xestando-claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "erp",
+    "invoicing",
+    "accounting",
+    "expenses",
+    "spain",
+    "verifactu",
+    "smb",
+    "mcp"
+  ],
+  "logo": "assets/logo.svg",
+  "mcpServers": "./mcp.json"
+}

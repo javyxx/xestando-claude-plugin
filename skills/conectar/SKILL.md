@@ -1,4 +1,5 @@
 ---
+name: conectar
 description: Comprueba la conexión con Xestando y muestra qué puedes hacer desde aquí
 ---
 
@@ -14,5 +15,6 @@ Comprueba el estado de la conexión con Xestando y resume lo que hay disponible:
 
 Termina con una lista corta de lo que puede pedirte desde el terminal: crear facturas y
 gastos (incluso a partir de PDFs del disco), presupuestos, contactos, eventos de agenda,
-correos y campañas, posts de LinkedIn, informes en PDF y consultas de ficheros.
-Recuérdale que todo lo que escriba se aprueba antes en la app de Xestando.
+correos y campañas, posts de LinkedIn, plantillas HTML, buscar en el conocimiento de la
+empresa y consultar ficheros. Recuérdale que todo lo que escriba se aprueba antes en la
+app de Xestando.

@@ -6,15 +6,15 @@
     "url": "https://xestando.com"
   },
   "metadata": {
-    "description": "Official Xestando plugin for Claude Code",
-    "version": "0.1.0"
+    "description": "Official Xestando plugin for Claude Code and Cursor",
+    "version": "0.2.0"
   },
   "plugins": [
     {
       "name": "xestando",
       "source": "./",
       "category": "productivity",
-      "description": "Run your business from the terminal: Xestando's hosted MCP server brings invoices, expenses, quotes, contacts, files and PDF reports into Claude Code. Every write is a proposal that you approve in the Xestando app before anything is saved.",
+      "description": "Run your business from the terminal: Xestando's hosted MCP server brings invoices, expenses, quotes, contacts, files, knowledge and templates into Claude Code. Every write is a proposal that you approve in the Xestando app before anything is saved.",
       "homepage": "https://xestando.com/ia-conectada/",
       "keywords": [
         "erp",
