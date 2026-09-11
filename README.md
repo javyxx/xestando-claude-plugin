@@ -1,13 +1,13 @@
 # Xestando for Claude Code and Cursor
 
-Run your business from the terminal. This plugin connects Claude Code and Cursor to
-[Xestando](https://xestando.com), the business suite for Spanish freelancers and small
-companies: invoices, expenses, quotes, contacts, calendar, email, file storage,
-company knowledge and HTML templates.
+Connect Claude Code and Cursor to [Xestando](https://xestando.com), the Spanish
+business suite for freelancers and small companies: VERI*FACTU invoicing, expenses,
+quotes, contacts, calendar, email, file storage, company knowledge and HTML templates.
 
 **The AI proposes, you decide.** Every write goes through Xestando's approval flow: the
-tool creates a pending task, sends a push notification to your Xestando app, and nothing
-is saved until you review and approve it there. See
+hosted MCP creates a pending task, sends a push to your Xestando app, and nothing is
+saved until you review and approve it there. Prompt Shield redacts tax IDs, emails,
+phones and IBANs before they reach the model. See
 [xestando.com/ia-conectada](https://xestando.com/ia-conectada/).
 
 ## Install

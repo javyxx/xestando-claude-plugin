@@ -6,7 +6,7 @@
     "url": "https://xestando.com"
   },
   "metadata": {
-    "description": "Official Xestando plugin for Claude Code and Cursor",
+    "description": "Official Xestando plugin for Claude Code and Cursor: VERI*FACTU invoicing, expenses, quotes and company knowledge, with human approval before anything is saved.",
     "version": "0.2.0"
   },
   "plugins": [
@@ -14,7 +14,7 @@
       "name": "xestando",
       "source": "./",
       "category": "productivity",
-      "description": "Run your business from the terminal: Xestando's hosted MCP server brings invoices, expenses, quotes, contacts, files, knowledge and templates into Claude Code. Every write is a proposal that you approve in the Xestando app before anything is saved.",
+      "description": "Connect Claude Code to Xestando, the Spanish business suite for VERI*FACTU invoicing, expenses, quotes, contacts, files and company knowledge. Every write is a proposal: the hosted MCP creates a pending task, you approve it in the Xestando app, and Prompt Shield keeps tax IDs, emails and IBANs out of the model.",
       "homepage": "https://xestando.com/ia-conectada/",
       "keywords": [
         "erp",

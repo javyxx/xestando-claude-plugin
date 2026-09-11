@@ -2,6 +2,9 @@
 
 ## 0.2.0 — 2026-09-11
 
+- Complete the plugin listing description (what Xestando is, approval flow, Prompt
+  Shield) for Claude Code, Cursor and GitHub.
+
 - Align skills with the current hosted MCP: published write fields only (no tax IDs
   or addresses), `mcpSeleccionarFicha` / `mcpSolicitarSeleccion`, Prompt Shield
   placeholders, and `searchKnowledge`.

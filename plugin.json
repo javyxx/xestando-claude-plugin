@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "xestando",
   "version": "0.2.0",
-  "description": "Run your business from the terminal: Xestando's hosted MCP server brings invoices, expenses, quotes, contacts, files, knowledge and templates into Claude Code and Cursor. Every write is a proposal that you approve in the Xestando app before anything is saved.",
+  "description": "Connect Claude Code and Cursor to Xestando, the Spanish business suite for VERI*FACTU invoicing, expenses, quotes, contacts, files and company knowledge. Every write is a proposal: the hosted MCP creates a pending task, you approve it in the Xestando app, and Prompt Shield keeps tax IDs, emails and IBANs out of the model.",
   "author": {
     "name": "Xestando",
     "url": "https://xestando.com"

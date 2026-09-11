@@ -1,7 +1,7 @@
 {
   "name": "xestando",
   "version": "0.2.0",
-  "description": "Run your business from Cursor: invoices, expenses, quotes, contacts, files, knowledge and templates through Xestando's hosted MCP. Every write is a proposal you approve in the Xestando app.",
+  "description": "Connect Cursor to Xestando, the Spanish business suite for VERI*FACTU invoicing, expenses, quotes, contacts, files and company knowledge. Every write is a proposal: the hosted MCP creates a pending task, you approve it in the Xestando app, and Prompt Shield keeps tax IDs, emails and IBANs out of the model.",
   "author": {
     "name": "Xestando"
   },
