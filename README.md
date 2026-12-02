@@ -90,6 +90,9 @@ notificación push y esperan a que la apruebes en la app. Si no la apruebas, cad
 - Product: [xestando.com](https://xestando.com)
 - How connected AI works: [xestando.com/ia-conectada](https://xestando.com/ia-conectada/)
 - App: [app.xestando.com](https://app.xestando.com)
+- Help and contact: [xestando.com/support](https://xestando.com/support/) · info@xestando.com
+- Privacy policy: [xestando.com/privacidad](https://xestando.com/privacidad/)
+- Terms: [xestando.com/terminos](https://xestando.com/terminos/)
 
 ## License
 

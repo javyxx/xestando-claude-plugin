@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.2.1 — 2026-12-02
+
+- Declare the privacy policy (`privacyPolicyUrl`) and link support, privacy and terms
+  from the README, as the Claude plugin directory requires for plugins that connect
+  to a remote MCP server.
+- Name the legal holder in `LICENSE`.
+- Ignore macOS `.DS_Store` files.
+
 ## 0.2.0 — 2026-09-11
 
 - Complete the plugin listing description (what Xestando is, approval flow, Prompt
