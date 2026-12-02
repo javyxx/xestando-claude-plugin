@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.2 — 2026-12-02
+
+- Quote the `argument-hint` values in the skills' front matter, so that the Claude
+  plugin directory and Claude Code read them the same way. 0.2.1 was refused by the
+  directory policy for that reason and never went live.
+
 ## 0.2.1 — 2026-12-02
 
 - Declare the privacy policy (`privacyPolicyUrl`) and link support, privacy and terms

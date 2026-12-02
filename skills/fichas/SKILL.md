@@ -1,7 +1,7 @@
 ---
 name: fichas
 description: Consulta clientes, proveedores y empleados de Xestando
-argument-hint: [búsqueda o tipo: cliente|proveedor|empleado]
+argument-hint: "[búsqueda o tipo: cliente|proveedor|empleado]"
 ---
 
 Consulta las fichas de Xestando que encajen con: $ARGUMENTS

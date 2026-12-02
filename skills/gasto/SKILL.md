@@ -1,7 +1,7 @@
 ---
 name: gasto
 description: Registra gastos en Xestando leyendo facturas o tickets del disco
-argument-hint: [ruta a factura/ticket, carpeta, o descripción del gasto]
+argument-hint: "[ruta a factura/ticket, carpeta, o descripción del gasto]"
 ---
 
 Registra en Xestando el gasto o los gastos de: $ARGUMENTS

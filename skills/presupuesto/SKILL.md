@@ -1,7 +1,7 @@
 ---
 name: presupuesto
 description: Prepara un presupuesto en Xestando a partir de un alcance o de código del repo
-argument-hint: [cliente y alcance del trabajo]
+argument-hint: "[cliente y alcance del trabajo]"
 ---
 
 Prepara un presupuesto en Xestando para: $ARGUMENTS

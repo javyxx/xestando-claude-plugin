@@ -1,7 +1,7 @@
 ---
 name: conocimiento
 description: Busca en el conocimiento y las normas de la empresa en Xestando
-argument-hint: [consulta, o normas]
+argument-hint: "[consulta, o normas]"
 ---
 
 Busca en el conocimiento de Xestando: $ARGUMENTS

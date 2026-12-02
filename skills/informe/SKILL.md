@@ -1,7 +1,7 @@
 ---
 name: informe
 description: Genera un informe en HTML y lo guarda como plantilla en Xestando
-argument-hint: [tema del informe]
+argument-hint: "[tema del informe]"
 ---
 
 Genera un informe en Xestando sobre: $ARGUMENTS

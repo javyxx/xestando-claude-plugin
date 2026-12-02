@@ -1,7 +1,7 @@
 ---
 name: factura
 description: Prepara una factura en Xestando a partir de una descripción o de un fichero
-argument-hint: [cliente y conceptos, o ruta a un fichero]
+argument-hint: "[cliente y conceptos, o ruta a un fichero]"
 ---
 
 Prepara una factura en Xestando con esto: $ARGUMENTS
