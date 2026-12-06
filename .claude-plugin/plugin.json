@@ -2,8 +2,8 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "xestando",
   "displayName": "Xestando",
-  "version": "0.2.2",
-  "description": "Connect Claude Code to Xestando, the Spanish business suite for VERI*FACTU invoicing, expenses, quotes, contacts, files and company knowledge. Every write is a proposal: the hosted MCP creates a pending task, you approve it in the Xestando app, and Prompt Shield keeps tax IDs, emails and IBANs out of the model.",
+  "version": "0.3.0",
+  "description": "Connect Claude Code to Xestando, the Spanish business suite for VERI*FACTU invoicing, expenses, quotes, contracts, payment reminders, contacts, calendar, files and company knowledge, with a generator for an online storefront that sells through Xestando. Every write is a proposal: the hosted MCP creates a pending task, you approve it in the Xestando app, and Prompt Shield keeps tax IDs, emails, phones and IBANs out of the model.",
   "author": {
     "name": "Xestando",
     "url": "https://xestando.com"
@@ -19,6 +19,8 @@
     "expenses",
     "spain",
     "verifactu",
+    "contracts",
+    "payments",
     "smb",
     "mcp"
   ],

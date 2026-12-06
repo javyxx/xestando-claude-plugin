@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="es">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<meta name="description" content="Catálogo y pedidos online del negocio." />
+	<title>Mi negocio</title>
+	<link rel="stylesheet" href="storefront.css" />
+	<script src="i18n.js" defer></script>
+	<script src="voice.js" defer></script>
+	<script src="storefront.js" defer></script>
+</head>
+<body>
+	<a class="skip-link" href="#catalog" data-t="Ir al catálogo">Ir al catálogo</a>
+	<header class="topbar">
+		<a class="brand" href="#"><img id="logo" alt="" hidden /><strong id="brand-name">Mi negocio</strong></a>
+		<span id="table" class="table-badge" hidden></span>
+		<label id="language-picker" class="language" hidden><span class="visually-hidden" data-t="Idioma">Idioma</span><select id="language"></select></label>
+		<a href="#cart"><span data-t="Tu selección">Tu selección</span> <span id="cart-count">0</span></a>
+	</header>
+	<div id="notice" role="status" class="notice">Cargando el catálogo…</div>
+	<div class="store">
+		<section class="hero"><div class="hero__copy"><span class="eyebrow" data-t="Bienvenido a nuestra web">Bienvenido a nuestra web</span><h1 id="name">Mi negocio</h1><p id="description"></p><a class="button" href="#catalog" data-t="Descubre el catálogo">Descubre el catálogo</a></div><img id="cover" class="hero__image" alt="" hidden /></section>
+		<main id="catalog" class="catalog">
+			<h2 id="catalog-title">Nuestro catálogo</h2>
+			<p id="catalog-hint"></p>
+			<div id="voice" class="voice" hidden>
+				<button id="read-menu" type="button" class="voice__button" aria-pressed="false" hidden></button>
+				<button id="voice-order" type="button" class="voice__button" aria-pressed="false" hidden></button>
+			</div>
+			<section id="voice-proposal" class="proposal" aria-live="polite" hidden></section>
+			<div id="products" class="products"></div>
+		</main>
+		<aside id="cart" class="cart"><h2 data-t="Tu selección">Tu selección</h2><p id="cart-empty" data-t="Elige un producto o servicio para empezar.">Elige un producto o servicio para empezar.</p><ul id="cart-items"></ul><strong id="total"></strong><button id="continue" type="button" disabled data-t="Continuar">Continuar</button></aside>
+		<section id="checkout" class="checkout" aria-label="Datos y pago" hidden><h2 data-t="Completa tu solicitud">Completa tu solicitud</h2><div id="payment"></div></section>
+	</div>
+	<footer>
+		<div id="visit" class="visit" hidden>
+			<div id="hours" hidden><h2 data-t="Horario">Horario</h2><ul id="hours-list"></ul></div>
+			<div id="contact" hidden><h2 data-t="Contacto">Contacto</h2><p id="address"></p><p><a id="phone" hidden></a></p><p><a id="email" hidden></a></p></div>
+		</div>
+		<div class="made-with"><span data-t="Creado con">Creado con</span><span class="xestando-mark"><img id="xestando-logo" alt="" /></span><a id="xestando-link" href="https://xestando.com" target="_blank" rel="noopener">Xestando</a></div>
+	</footer>
+</body>
+</html>

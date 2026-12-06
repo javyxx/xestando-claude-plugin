@@ -1,5 +1,22 @@
 # Changelog
 
+## 0.3.0 — 2026-12-06
+
+- Follow the hosted MCP as it is today. Since October 2026 it only accepted Prompt Shield
+  placeholders in most fields, so the 0.2 skills, which sent concepts and searches in
+  plain text, failed against it. The server now takes business text (concepts, quote and
+  contract lines, searches, the client's name) in plain text again, while emails, phone
+  numbers, tax IDs, IBANs and addresses stay as placeholders.
+- Drop the text deobfuscation tool, which the server no longer offers to external
+  clients.
+- Invoices and expenses in batches of up to 100, with the supplier's invoice number and
+  the tax base on expenses; quotes by client reference and lines.
+- New skills: `contrato` (contract document with PDF form fields, template, then a
+  contract clients sign and pay from a link), `cobros` (payment reminders for overdue or
+  pending invoices), `cita` (prepare, schedule and close client visits) and
+  `negocio-online` (storefront, services site or restaurant menu on the business's own
+  domain, connected to Xestando's catalogue and checkout).
+
 ## 0.2.2 — 2026-12-02
 
 - Quote the `argument-hint` values in the skills' front matter, so that the Claude

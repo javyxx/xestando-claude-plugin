@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="es">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<meta name="robots" content="noindex" />
+	<title>Carteles de mesa</title>
+	<link rel="stylesheet" href="storefront.css" />
+	<script src="qr.js" defer></script>
+	<script src="mesas.js" defer></script>
+</head>
+<body class="tables-page">
+	<header class="tables-toolbar">
+		<div>
+			<h1>Carteles de mesa</h1>
+			<p id="tables-hint">Cada cartel lleva el código de su mesa: quien lo escanea abre la carta en su idioma y su pedido llega con el número de mesa.</p>
+		</div>
+		<button id="print" type="button">Imprimir</button>
+	</header>
+	<div id="notice" role="status" class="notice" hidden></div>
+	<main id="tables" class="tables"></main>
+</body>
+</html>

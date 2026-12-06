@@ -1,13 +1,14 @@
 # Xestando for Claude Code and Cursor
 
 Connect Claude Code and Cursor to [Xestando](https://xestando.com), the Spanish
-business suite for freelancers and small companies: VERI*FACTU invoicing, expenses,
-quotes, contacts, calendar, email, file storage, company knowledge and HTML templates.
+business suite for freelancers, small companies and their advisors: VERI*FACTU
+invoicing, expenses, quotes, contracts, payment reminders, contacts, calendar and client
+visits, email, file storage, company knowledge and HTML templates.
 
 **The AI proposes, you decide.** Every write goes through Xestando's approval flow: the
 hosted MCP creates a pending task, sends a push to your Xestando app, and nothing is
-saved until you review and approve it there. Prompt Shield redacts tax IDs, emails,
-phones and IBANs before they reach the model. See
+saved until you review and approve it there. Prompt Shield keeps tax IDs, emails,
+phones, IBANs and addresses out of the model. See
 [xestando.com/ia-conectada](https://xestando.com/ia-conectada/).
 
 ## Install
@@ -47,28 +48,38 @@ and Spanish invoicing conventions, and Xestando's hosted MCP server
 | `/xestando:informe` | Writes an HTML report and saves it as a template in Xestando |
 | `/xestando:fichas` | Looks up clients, providers and employees |
 | `/xestando:conocimiento` | Searches company knowledge and norms in Xestando |
+| `/xestando:contrato` | Drafts the contract document, saves it as a template and prepares a contract your clients sign and pay from a link |
+| `/xestando:cobros` | Asks clients to pay overdue or pending invoices by email, WhatsApp or push |
+| `/xestando:cita` | Prepares a client meeting, schedules it, or closes a visit from what you tell it |
+| `/xestando:negocio-online` | Generates a storefront, services site or restaurant menu on your own domain, connected to Xestando's catalogue and checkout |
 
-The MCP server also exposes tools for contacts, calendar events, email and email
-campaigns, LinkedIn posts, letting the user pick a record by push, file storage and
-requesting information from a person by push or WhatsApp. Claude and Cursor pick them
-as needed.
+The MCP server also exposes tools for contacts, email and email campaigns, social posts,
+letting the user pick a record by push, file storage and requesting information from a
+person by push or WhatsApp. Claude and Cursor pick them as needed.
 
 ## Data and safety
 
 - **Nothing is written without your approval.** Write tools return a `confirmationUrl`
   and a task; the operation only runs after you approve it in Xestando, and it expires
   if you don't.
-- **Write tools only send published fields.** Tax IDs, addresses, health data,
-  credentials and card numbers stay in Xestando; the agent does not ask for them.
-- **Prompt Shield** redacts emails, phone numbers, tax IDs and IBANs before context
-  reaches the model; real values are restored server-side only after authorization.
-- **Read tools** (clients, providers, employees, file listings, knowledge search)
-  return data from your own account to the model in the conversation, as any MCP tool
-  does.
+- **Write tools only send published fields.** Business text (invoice concepts, quote
+  lines, contract terms, searches) goes in plain text; emails, phone numbers, tax IDs,
+  IBANs and addresses are only accepted as Prompt Shield placeholders or as references
+  to existing records. Health data, credentials and card numbers stay in Xestando; the
+  agent does not ask for them.
+- **Prompt Shield** replaces emails, phone numbers, tax IDs, IBANs and addresses with
+  placeholders before results reach the model; real values are restored server-side only
+  inside an approved operation.
+- **Read tools** (clients, providers, employees, file listings, knowledge search, meeting
+  preparation) return data from your own account to the model in the conversation, as
+  any MCP tool does. Knowledge search and meeting preparation answer in plain text.
 - **Local files stay local** unless you ask for them: the commands that read invoices or
   tickets from disk send only the published fields of the resulting accounting entry.
-- The plugin ships no binaries, no hooks and no scripts — manifests, an MCP endpoint
-  and markdown skills.
+- The plugin ships no binaries and no hooks: manifests, an MCP endpoint and markdown
+  skills. The only scripts belong to `negocio-online`: a dependency-free Node generator
+  that runs when you ask for a storefront and writes to the folder you choose. The site
+  it creates reads Xestando's public catalogue and embeds Xestando's checkout; it holds
+  no tokens or keys.
 
 ## En español
 
@@ -80,7 +91,9 @@ repositorio. Ejecuta `/mcp` y entra con tu cuenta.
 Sirve para lo que ya haces en Xestando, pero desde el terminal y con los ficheros del
 disco a mano: registrar la carpeta de facturas del trimestre como gastos, emitir una
 factura a partir de un parte de horas, presupuestar una feature leyendo el repositorio,
-consultar el conocimiento de la empresa o guardar un informe como plantilla.
+redactar un contrato que tus clientes firman y pagan desde un enlace, reclamar las
+facturas vencidas, preparar una visita, consultar el conocimiento de la empresa o crear
+la web de tu negocio online conectada al cobro de Xestando.
 
 Ninguna tool guarda nada por su cuenta. Todas preparan la operación, te mandan una
 notificación push y esperan a que la apruebes en la app. Si no la apruebas, caduca.
