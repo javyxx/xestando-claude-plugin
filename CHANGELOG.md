@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.3.1 — 2026-12-06
+
+- `negocio-online` is now markdown only. Claude writes the site from the integration
+  contract, or works on one made with the starter the user downloads from Xestando, so
+  the plugin no longer ships the Node generator or the starter's HTML, CSS and JavaScript.
+  The Claude plugin directory accepts those files only from verified organisations and
+  refused 0.3.0 for them, which never went live.
+
 ## 0.3.0 — 2026-12-06
 
 - Follow the hosted MCP as it is today. Since October 2026 it only accepted Prompt Shield

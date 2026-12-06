@@ -75,10 +75,9 @@ person by push or WhatsApp. Claude and Cursor pick them as needed.
   any MCP tool does. Knowledge search and meeting preparation answer in plain text.
 - **Local files stay local** unless you ask for them: the commands that read invoices or
   tickets from disk send only the published fields of the resulting accounting entry.
-- The plugin ships no binaries and no hooks: manifests, an MCP endpoint and markdown
-  skills. The only scripts belong to `negocio-online`: a dependency-free Node generator
-  that runs when you ask for a storefront and writes to the folder you choose. The site
-  it creates reads Xestando's public catalogue and embeds Xestando's checkout; it holds
+- The plugin ships no scripts, binaries or hooks: manifests, an MCP endpoint and
+  markdown skills. For `negocio-online`, Claude writes the site in the folder you
+  choose; it reads Xestando's public catalogue and embeds Xestando's checkout, and holds
   no tokens or keys.
 
 ## En español

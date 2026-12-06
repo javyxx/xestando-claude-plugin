@@ -55,16 +55,31 @@ El checkout llama a `POST /services/public/businesses/{businessId}/requests`, co
 
 La tarjeta actual no añade Apple Pay/Google Pay. Un iframe no evita las condiciones de los wallets. Si se incorporan, revisar [registro de dominios de Stripe](https://docs.stripe.com/payments/payment-methods/pmd-registration) y [Express Checkout](https://docs.stripe.com/elements/express-checkout-element): pueden requerir registrar dominio superior y dominio del frame, incluida la cuenta Connect correspondiente.
 
-## Web de partida
+## Estructura de la web
 
-`store-config.json` guarda `businessId`, `platformOrigin`, `customDomain`, `name`, `designVariant`, `languages` (el primero es el idioma del catálogo) y, si el local tiene mesas, `tables`. Se puede editar a mano para añadir un idioma o una mesa.
+`store-config.json` guarda `businessId`, `platformOrigin`, `customDomain`, `name`, `designVariant`, `languages` (el primero es el idioma del catálogo) y, si el local tiene mesas, `tables` (lista de etiquetas de hasta 40 caracteres en una línea, sin repetir; como mucho 300). Se puede editar a mano para añadir un idioma o una mesa. Valida al leerlo que `platformOrigin` sea un origen HTTPS (o `localhost` en desarrollo) y que la mesa de `?mesa=` esté en `tables`.
 
-| Fichero | Qué hace |
-| --- | --- |
-| `index.html`, `storefront.js`, `storefront.css` | Catálogo, selección, checkout, mesa, horario, contacto y JSON-LD. |
-| `i18n.js` | Elige el idioma (`?lang=`, el recordado o el del navegador) y traduce con `translations/<idioma>.json`. |
-| `voice.js` | Lectura en alto y pedido por voz con las API del navegador. |
-| `qr.js` | Códigos QR sin dependencias (modo byte, corrección M, hasta 213 bytes). |
-| `mesas.html`, `mesas.js` | Carteles de mesa para imprimir. No se enlazan desde la carta ni se indexan. |
+```json
+{
+  "businessId": "UUID-DEL-NEGOCIO",
+  "platformOrigin": "https://app.xestando.com",
+  "customDomain": "carta.ejemplo.es",
+  "name": "Mi restaurante",
+  "designVariant": "EDITORIAL",
+  "languages": ["es", "en", "fr"],
+  "tables": ["1", "2", "Terraza 1"]
+}
+```
 
-Los textos que escribe la web pasan por `t('…')` con el texto literal en español, o por el atributo `data-t` en el HTML: de ahí los extrae `scripts/prepare-translations.mjs`. Mantén ese patrón al añadir textos y vuelve a ejecutar el script. Los textos del catálogo pasan por `c(…)`, que devuelve el original cuando falta la traducción. Los huecos se escriben entre llaves (`t('Mesa {mesa}', { mesa })`).
+`translations/<idioma>.json` tiene dos apartados con el texto original como clave:
+
+```json
+{
+  "interface": { "Tu selección": "Your order", "Mesa {mesa}": "Table {mesa}" },
+  "catalog": { "Pulpo á feira": "Galician-style octopus" }
+}
+```
+
+Los textos que escribe la web pasan por una función `t('…')` con el texto literal en el idioma del catálogo, o por un atributo `data-t` en el HTML, para que sea fácil reunirlos al traducir. Los textos del catálogo pasan por `c(…)`, que devuelve el original cuando falta la traducción. Los huecos se escriben entre llaves (`t('Mesa {mesa}', { mesa })`). Los nombres que se envían al checkout son siempre los originales, aunque la web los muestre traducidos.
+
+Una web hecha con la web de partida que el usuario descarga desde `/shop-configuration` sigue esta misma estructura: `index.html`, `storefront.js` y `storefront.css` (catálogo, selección, checkout, mesa, horario, contacto y JSON-LD), `i18n.js`, `voice.js`, `qr.js` y `mesas.html` con `mesas.js`.
