@@ -1,6 +1,6 @@
-# Xestando for Claude Code and Cursor
+# Xestando for Claude Code, Cursor and Antigravity
 
-Connect Claude Code and Cursor to [Xestando](https://xestando.com), the Spanish
+Connect Claude Code, Cursor and Google Antigravity to [Xestando](https://xestando.com), the Spanish
 business suite for freelancers, small companies and their advisors: VERI*FACTU
 invoicing, expenses, quotes, contracts, payment reminders, contacts, calendar and client
 visits, email, file storage, company knowledge and HTML templates.
@@ -29,6 +29,15 @@ install **Xestando** from Customize. Until then, add the GitHub repo as a plugin
 source (`/add-plugin https://github.com/javyxx/xestando-claude-plugin`) or load it
 from `~/.cursor/plugins/local/xestando`.
 
+### Antigravity
+
+When the plugin is listed in the Antigravity Marketplace, install **Xestando** from
+Customizations. Until then, clone this repository and run
+`agy plugin install <path-to-clone>`. Open `/plugin`, expand **xestando** and choose
+**Sign in**. Antigravity reads `.antigravity-plugin/plugin.json` and `mcp_config.json`;
+the warnings `agy plugin validate --strict` gives about `.mcp.json`, `mcp.json` and the
+root `plugin.json` are expected, since those files belong to Claude Code and Cursor.
+
 Authentication is OAuth 2.1 with PKCE against `oauth2.xestando.com`; the client
 registers itself dynamically, so there are no tokens or secrets to paste or store in
 the repository. You need a Xestando account.
@@ -55,7 +64,7 @@ and Spanish invoicing conventions, and Xestando's hosted MCP server
 
 The MCP server also exposes tools for contacts, email and email campaigns, social posts,
 letting the user pick a record by push, file storage and requesting information from a
-person by push or WhatsApp. Claude and Cursor pick them as needed.
+person by push or WhatsApp. The agent picks them as needed.
 
 ## Data and safety
 
@@ -82,9 +91,10 @@ person by push or WhatsApp. Claude and Cursor pick them as needed.
 
 ## En español
 
-Este plugin conecta Claude Code y Cursor con tu cuenta de Xestando. En Claude Code
+Este plugin conecta Claude Code, Cursor y Antigravity con tu cuenta de Xestando. En Claude Code
 instálalo con `/plugin marketplace add javyxx/xestando-claude-plugin` y
-`/plugin install xestando@xestando`. En Cursor, desde el marketplace o añadiendo el
+`/plugin install xestando@xestando`. En Antigravity, con `agy plugin install` sobre una copia del repositorio
+mientras no esté en su marketplace. En Cursor, desde el marketplace o añadiendo el
 repositorio. Ejecuta `/mcp` y entra con tu cuenta.
 
 Sirve para lo que ya haces en Xestando, pero desde el terminal y con los ficheros del

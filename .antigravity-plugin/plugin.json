@@ -1,0 +1,22 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "xestando",
+  "displayName": "Xestando",
+  "version": "0.3.2",
+  "description": "Xestando for Spanish freelancers, small firms and advisors: invoices, expenses, quotes, contracts and payment reminders, each approved in the Xestando app.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Check my Xestando connection and show what I can do",
+    "Register the invoices in this folder as expenses in Xestando",
+    "Prepare a quote in Xestando for the feature in this repo"
+  ],
+  "author": {
+    "name": "Xestando",
+    "email": "info@xestando.com",
+    "url": "https://xestando.com"
+  },
+  "homepage": "https://xestando.com/ia-conectada/",
+  "repository": "https://github.com/javyxx/xestando-claude-plugin",
+  "license": "MIT",
+  "keywords": ["erp", "invoicing", "accounting", "expenses", "spain", "verifactu", "contracts", "payments", "smb", "mcp"]
+}

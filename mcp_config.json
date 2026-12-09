@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "xestando": {
+      "url": "https://api.xestando.com/mcp"
+    }
+  }
+}

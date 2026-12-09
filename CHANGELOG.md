@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.2 — 2026-12-09
+
+- Google Antigravity support: `.antigravity-plugin/plugin.json` and `mcp_config.json`
+  with the same hosted MCP server and the same skills. Nothing changes for Claude Code
+  or Cursor.
+
 ## 0.3.1 — 2026-12-06
 
 - `negocio-online` is now markdown only. Claude writes the site from the integration
