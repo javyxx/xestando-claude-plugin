@@ -7,7 +7,7 @@
   },
   "metadata": {
     "description": "Official Xestando plugin for Claude Code and Cursor: VERI*FACTU invoicing, expenses, quotes, contracts, payment reminders and company knowledge, with human approval before anything is saved.",
-    "version": "0.3.2"
+    "version": "0.3.3"
   },
   "plugins": [
     {

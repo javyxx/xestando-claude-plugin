@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "xestando",
   "displayName": "Xestando",
-  "version": "0.3.2",
+  "version": "0.3.3",
   "description": "Xestando for Spanish freelancers, small firms and advisors: invoices, expenses, quotes, contracts and payment reminders, each approved in the Xestando app.",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [

@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.3.3 — 2026-12-09
+
+- Right after installing, the Xestando tools are missing until the account is connected,
+  and most installs never got that far. The `xestando` and `conectar` skills now spot it
+  and walk the user through `/mcp` (or Settings → Connectors), signing in or creating a
+  free account, and activating it in the same browser.
+
 ## 0.3.2 — 2026-12-09
 
 - Google Antigravity support: `.antigravity-plugin/plugin.json` and `mcp_config.json`

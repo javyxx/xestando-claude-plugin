@@ -1,6 +1,6 @@
 ---
 name: xestando
-description: "Use when working with the user's business data in Xestando — invoices, expenses, quotes, contracts, payment reminders, contacts, calendar and client visits, email, social posts, templates, reports, company knowledge, files or an online storefront — through the Xestando MCP tools. Explains the approve-in-app flow every write goes through and what may be sent in plain text."
+description: "Use when working with the user's business data in Xestando — invoices, expenses, quotes, contracts, payment reminders, contacts, calendar and client visits, email, social posts, templates, reports, company knowledge, files or an online storefront — through the Xestando MCP tools. Explains the approve-in-app flow every write goes through, what may be sent in plain text, and how to connect the account when the Xestando tools are not available yet, as right after installing the plugin."
 ---
 
 # Trabajar con Xestando
@@ -141,8 +141,21 @@ solo admiten `destinatario` (el `referenciaId`), `tipo` y `campo`: `estadoTrabaj
 URL pública) y `mcpCrearCampanaEmailConfirmacionPush` (HTML de email con estilos en línea)
 preparan la publicación o la campaña; el usuario la revisa y la aprueba en Xestando.
 
-## Si las tools no responden
+## Si las tools no aparecen o no responden
 
-Un 401 significa que la sesión OAuth con `oauth2.xestando.com` no está iniciada o ha
-caducado: el usuario debe ejecutar `/mcp` y completar el login en el navegador.
-`healthCheck` comprueba que el servidor responde.
+Mientras el servidor `xestando` no esté conectado, sus tools no aparecen. Pasa justo
+después de instalar el plugin. En ese caso no inventes datos ni pases a otra cosa: explica
+cómo conectarlo, en el idioma del usuario.
+
+1. En Claude Code, ejecutar `/mcp`, elegir `xestando` y pulsar «Authenticate». En Claude.ai
+   o Cowork, conectar Xestando en Ajustes → Conectores.
+2. En la página de Xestando que se abre, entrar o crear una cuenta gratis. Con Google se
+   vuelve directamente. Si se registra con correo, tiene que abrir el enlace de activación
+   en ese mismo navegador y entrar: la conexión sigue sola.
+3. Si el asistente dejó de esperar mientras activaba la cuenta, repetir el paso 1.
+
+Para aprobar lo que prepares le vendrá bien la app de Xestando en el móvil, o
+`app.xestando.com` en el navegador.
+
+Un 401 significa que la sesión OAuth con `oauth2.xestando.com` ha caducado: los mismos
+pasos la renuevan. `healthCheck` comprueba que el servidor responde.

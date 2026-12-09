@@ -20,7 +20,9 @@ phones, IBANs and addresses out of the model. See
 /plugin install xestando@xestando
 ```
 
-Then run `/mcp`, pick `xestando` and sign in.
+Then run `/mcp`, pick `xestando` and choose **Authenticate**. Sign in, or create a free
+account on the page that opens; if you sign up with email, open the activation link in
+the same browser and sign in there to finish connecting.
 
 ### Cursor
 
